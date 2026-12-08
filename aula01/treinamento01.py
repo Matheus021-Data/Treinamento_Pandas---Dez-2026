@@ -161,9 +161,9 @@ dfnova_tabela['classificacao'] = dfnova_tabela['renda_mensal'].apply(classificar
 #FAZENDO UMA COMPARAÇÃO PERCENTUAL DE ATIVOS E INATIVOS, 250 cadastro   
 
 # cadas_ativo = dfnova_tabela[dfnova_tabela['status'] == 'Ativo']['status'].count()
-# cadas_ativo = (cadas_ativo /250) * 100 
+# cadas_ativo = (cadas_ativo /dfnova_tabela['id_cliente'].count()) * 100 
 # cadas_inativo = dfnova_tabela[dfnova_tabela['status'] == 'Inativo']['status'].count()
-# cadas_inativo = (cadas_inativo/250)*100
+# cadas_inativo = (cadas_inativo/dfnova_tabela['id_cliente'].count())*100
 
 # print(f'Cadastro ativo percentual {cadas_ativo:.2f}%')
 # print(f'\nCadastro inativo percetntual {cadas_inativo:.2f}%')
